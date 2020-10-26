@@ -1,4 +1,4 @@
-# Quick Overview for Collaborators
+# Quick Overview for Collaborators: Nuxt, Vue, Vuetify, and Continuous Integration
 ## Acknowledgement
 This overview was compiled from information found on the Quick Start guides published by Nuxt.js, Vue.js, and Vuetify. It is summarized here as a resource for collaborators on the TreeGen team. Please reference those original sources for more information.
 ### Links
