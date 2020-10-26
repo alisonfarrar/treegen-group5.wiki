@@ -48,3 +48,7 @@ _**The following directories may not be needed for smaller projects:**_
 * vue-test-utils allows interaction with Vue components in Jest
 * See this for more information [Vue.js documentation on testing](https://vuejs.org/v2/guide/testing.html)
 
+## Continuous Integration
+* Using GitHub Actions
+* Testing with Jest
+* CircleCI
